@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeremy Olanda - Interactive Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading" id="loading">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+        <div class="nav-logo">JO</div>
+        <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <ul class="nav-menu">
+            <li class="nav-item active" onclick="scrollToSection('hero')">Home</li>         
+            <li class="nav-item" onclick="scrollToSection('skills')">Skills</li>
+            <li class="nav-item" onclick="scrollToSection('current-education')">Current Journey</li>
+            <li class="nav-item" onclick="scrollToSection('key-achievements')">Key Achievements</li>
+            <li class="nav-item" onclick="scrollToSection('experience')">Experience</li>               
+            <li class="nav-item" onclick="scrollToSection('education')">Education</li>
+            <li class="nav-item" onclick="scrollToSection('contact')">Contact</li>
+        </ul>
+        </div>
+    </nav>
+
+    <!-- Background Animation -->
+    <div class="bg-animation">
+    <div class="floating-shapes" id="floatingShapes" style="width:100vw;height:100vh;position:absolute;top:0;left:0;"></div>
+    <div class="particles" id="particles"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">JEREMY OLANDA</h1>
+            <h2 class="hero-subtitle"><span id="typing-subtitle"></span></h2>
+            <p class="hero-description">
+                Software Engineer with expertise in development, testing, deployment, and backend support. Currently advancing technical capabilities
+                in modern web technologies at Southern Alberta Institute of Technology (SAIT). Proven track record of delivering scalable, cost-effective
+                solutions while leading cross-functional development teams and optimizing enterprise-grade systems for global organizations. 
+            </p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('experience')">
+                    🚀 View My Work
+                </button>
+                <button class="btn btn-secondary" onclick="showContactModal()">
+                    💬 Get In Touch
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+        <h2 class="section-title">TECHNICAL SKILLS</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-category">🔥 PROGRAMMING LANGUAGES</div>
+                <div class="skill-items">
+                    <span class="skill-tag">C/C++</span>
+                    <span class="skill-tag">Java</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">JavaScript</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-category">🌐 FRONT-END DEVELOPMENT</div>
+                <div class="skill-items">
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">Vite</span>                    
+                    <span class="skill-tag">Bootstrap</span>
+                    <span class="skill-tag">Tailwind CSS</span>
+                    <span class="skill-tag">Responsive Design</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-category">🛠 BACK-END DEVELOPMENT</div>
+                <div class="skill-items">
+                    <span class="skill-tag">Node.js</span>                    
+                    <span class="skill-tag">Flask</span>
+                    <span class="skill-tag">Django</span>
+                    <span class="skill-tag">RESTful APIs</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-category">🗄️ DATABASES</div>
+                <div class="skill-items">
+                    <span class="skill-tag">PostgreSQL</span>
+                    <span class="skill-tag">MySQL</span>
+                    <span class="skill-tag">SQLite</span>
+                    <span class="skill-tag">MongoDB</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-category">🔬 PYTHON LIBRARIES</div>
+                <div class="skill-items">
+                    <span class="skill-tag">NumPy</span>
+                    <span class="skill-tag">Pandas</span>
+                    <span class="skill-tag">OpenCV</span>
+                    <span class="skill-tag">PIL</span>
+                    <span class="skill-tag">Matplotlib</span>
+                    <span class="skill-tag">TensorFlow</span>
+                    <span class="skill-tag">Keras</span>
+                    <span class="skill-tag">NLTK</span>
+                    <span class="skill-tag">PyTesseract-OCR</span>
+                    <span class="skill-tag">Python Websocket</span>                                        
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-category">☁️ CLOUD DEVELOPMENT</div>
+                <div class="skill-items">
+                    <span class="skill-tag">Google Drive API</span>
+                    <span class="skill-tag">Google Firebase</span>
+                    <span class="skill-tag">Strapi</span>
+                    <span class="skill-tag">Render</span>
+                    <span class="skill-tag">Vercel</span>
+                    <span class="skill-tag">AWS</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-category">☁️ DEVELOPMENT TOOLS</div>
+                <div class="skill-items">
+                    <span class="skill-tag">Swagger</span>
+                    <span class="skill-tag">GitHub</span>
+                    <span class="skill-tag">Eclipse IDE</span>
+                    <span class="skill-tag">IntelliJ IDEA</span>
+                    <span class="skill-tag">PyCharm</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-category">☁️ WEB TECHNOLOGIES</div>
+                <div class="skill-items">
+                    <span class="skill-tag">Selenium</span>
+                    <span class="skill-tag">WebDriver</span>
+                    <span class="skill-tag">REST APIs</span>
+                    <span class="skill-tag">JSON</span>
+                </div>
+            </div>                         
+        </div>
+    </section>
+
+    <!-- Current Education Highlight -->
+    <section class="section" id="current-education">
+        <h2 class="section-title">Current Journey</h2>
+        <div class="education-current">
+            <div class="education-content">
+                <h3 class="education-title">Software Development Program</h3>
+                <h4 class="education-subtitle">Southern Alberta Institute of Technology (SAIT)</h4>
+                <p class="education-desc">
+                    Advancing technical expertise in modern full-stack development technologies and methodologies. 
+                    Comprehensive program covering contemporary web development frameworks, database management, 
+                    and cloud deployment strategies.
+                </p>
+                <div class="tech-tags">
+                    <span class="tech-tag">React + Vite</span>
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">Flask</span>
+                    <span class="tech-tag">Django</span>
+                    <span class="tech-tag">PostgreSQL</span>
+                    <span class="tech-tag">MongoDB</span>
+                    <span class="tech-tag">Firebase</span>
+                    <span class="tech-tag">Strapi Cloud</span>
+                    <span class="tech-tag">Render</span>
+                    <span class="tech-tag">Vercel</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Achievements -->
+    <section class="section" id="key-achievements">
+        <h2 class="section-title">Key Achievements</h2>
+        <div class="achievements-showcase">
+            <div class="achievement-card" data-company="Seagate Technology">
+                <div class="achievement-icon">💰</div>
+                <div class="achievement-title">Cost Optimization Leadership</div>
+                <div class="achievement-desc">
+                    Developed strategic implementation plan that saved SGD $100K by optimizing Blaze Advisor Agent software 
+                    upgrade from FICO Singapore for failed drive disposition processes.
+                </div>
+                <div class="achievement-company">@ Seagate Technology International</div>
+            </div>
+            <div class="achievement-card" data-company="Seagate Technology">
+                <div class="achievement-icon">🔬</div>
+                <div class="achievement-title">Patent Development</div>
+                <div class="achievement-desc">
+                    Served as Lead Programmer for proprietary Patent of Head Degradation Characterization for Data Storage Device, 
+                    contributing to company's intellectual property portfolio.
+                </div>
+                <div class="achievement-company">@ Seagate Technology International</div>
+            </div>
+            <div class="achievement-card" data-company="Seagate Technology">
+                <div class="achievement-icon">🏆</div>
+                <div class="achievement-title">Industry Recognition</div>
+                <div class="achievement-desc">
+                    Earned 2nd Quarter FY 2004 Asian GM Award for developing Head Instability Test for Data Storage Device, 
+                    recognizing exceptional technical innovation.
+                </div>
+                <div class="achievement-company">@ Seagate Technology International</div>
+            </div>
+            <div class="achievement-card" data-company="AMS International">
+                <div class="achievement-icon">⚡</div>
+                <div class="achievement-title">Technical Innovation</div>
+                <div class="achievement-desc">
+                    Python script development for Electro-Optical setup, characterization and data analysis systems, 
+                    enabling advanced automation and precision testing capabilities.
+                </div>
+                <div class="achievement-company">@ AMS International AG</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section class="section" id="experience">
+        <h2 class="section-title">Professional Journey</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-content" onclick="expandExperience(this)">
+                    <div class="company-name">KooBits Learning Pte. Ltd.</div>
+                    <div class="role-title">Senior Python Developer</div>
+                    <div class="duration">June 2022 - April 2024 | Singapore</div>
+                    <div class="role-description">
+                        Led Python development initiatives for educational technology solutions, focusing on automation, 
+                        multimedia processing, and workflow optimization.
+                    </div>
+                    <ul class="achievements-list">
+                        <li>Utilized OpenCV and PIL for advanced image processing and OCR capabilities</li>
+                        <li>Developed Blender plug-ins and automated After Effects workflows</li>
+                        <li>Created automation solutions for high-volume asset production</li>
+                        <li>Streamlined multimedia data management processes</li>
+                    </ul>
+                </div>
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-date">June 2022 - April 2024</span>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-content" onclick="expandExperience(this)">
+                    <div class="company-name">AMS International AG</div>
+                    <div class="role-title">Python Developer / Senior Software Engineer</div>
+                    <div class="duration">August 2017 - May 2022 | Singapore</div>
+                    <div class="role-description">
+                        Specialized in data analysis, automation solutions, and legacy system modernization 
+                        for new product research and development projects.
+                    </div>
+                    <ul class="achievements-list">
+                        <li>Comprehensive data mining and visualization using Python libraries</li>
+                        <li>Automation solutions for R&D equipment and devices</li>
+                        <li>Legacy C/C++ to Python conversion for faster testing</li>
+                        <li>Device inventory management with Pandas and SQLite</li>
+                    </ul>
+                </div>
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-date">August 2017 - May 2022</span>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-content" onclick="expandExperience(this)">
+                    <div class="company-name">Seagate Technology International</div>
+                    <div class="role-title">Senior Software Firmware Engineer</div>
+                    <div class="duration">October 2007 - June 2016 | Singapore</div>
+                    <div class="role-description">
+                        Multi-role technical leadership spanning Python, Java, and C/C++ development 
+                        for enterprise storage solutions.
+                    </div>
+                    <ul class="achievements-list">
+                        <li>Python testing of proprietary storage software</li>
+                        <li>Java enhancement for failed drive disposition monitoring</li>
+                        <li>C/C++ development for Serial Diagnostic Interface</li>
+                        <li>Mentored engineers across multiple international sites</li>
+                    </ul>
+                </div>
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-date">October 2007 - June 2016</span>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-content" onclick="expandExperience(this)">
+                    <div class="company-name">Seagate Technology International</div>
+                    <div class="role-title">Software Firmware Engineer II</div>
+                    <div class="duration">January 2001 - September 2007 | Singapore</div>
+                    <div class="role-description">
+                        Specialized in C/C++ software development for high-end storage products and analysis systems.
+                    </div>
+                    <ul class="achievements-list">
+                        <li>Process and Failure Analysis Testing software development</li>
+                        <li>SCSI/Fiber/SAS High-End Products software</li>
+                        <li>Quality assurance and testing protocols</li>
+                    </ul>
+                </div>
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-date">January 2001 - September 2007</span>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-content" onclick="expandExperience(this)">
+                    <div class="company-name">Fujitsu Computer Products Corporation</div>
+                    <div class="role-title">Firmware Engineer I & II</div>
+                    <div class="duration">May 1996 - December 2000 | Philippines</div>
+                    <div class="role-description">
+                        Foundation experience in firmware development and testing for hard disk drive systems.
+                    </div>
+                    <ul class="achievements-list">
+                        <li>C++ code development for Firmware Analysis Software</li>
+                        <li>Test tools for Fujitsu ATA HDD systems</li>
+                        <li>Compatibility evaluation and quality assurance</li>
+                    </ul>
+                </div>
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-date">May 1996 - December 2000</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Professional Certifications -->
+    <section class="section" id="education">
+        <h2 class="section-title">Education &amp; Professional Certifications</h2>
+        <div class="education-certifications">
+            <div class="certs-grid">
+                <div class="cert-card">
+                    <h3>Formal Education</h3>
+                    <ul>
+                        <li><strong>Interactive Design – Web Design and Development (2024 - PRESENT)</strong><br>Southern Alberta Institute of Technology (SAIT) | Calgary, Alberta</li>
+                        <li><strong>Bachelor of Science in Computer Engineering (1996)</strong><br>Lyceum of the Philippines University, Manila, Philippines</li>
+                    </ul>
+                </div>
+                <div class="cert-card">
+                    <h3>Recent Certifications (2022-2024)</h3>
+                    <ul>
+                        <li>LinkedIn Learning: CSS Fundamentals: Unlock the Power of Web Styling (December 2024)</li>
+                        <li>LinkedIn Learning: After Effects 2021 Essential Training (October 2024)</li>
+                        <li>LinkedIn Learning: Learning Webflow (August 2024)</li>
+                        <li>LinkedIn Learning: Figma Essential Training (June 2023)</li>
+                        <li>Udemy: Introduction to AWS - One Hour Crash Course (April 2023)</li>
+                        <li>Udemy: Web Design for Web Developers (June 2023)</li>
+                        <li>Udemy: Machine Learning for Absolute Beginners (December 2022)</li>
+                        <li>Coursera: University of Michigan - Web Application Technologies and Django (April 2022)</li>
+                        <li>Coursera: Johns Hopkins University - HTML, CSS, and JavaScript for Web Developers (March 2022)</li>
+                    </ul>
+                </div>
+                <div class="cert-card">
+                    <h3>Specialized Professional Training</h3>
+                    <ul>
+                        <li>Proprietary Module Characterization Training | Zurich, Switzerland (August 2019)</li>
+                        <li>High-End SDI Codes Support and Training | Minneapolis, Shakopee, U.S. (July–August 2013)</li>
+                        <li>High-End SCSI/Fiber Software Development Codes Training | Minneapolis, Shakopee, U.S. (September–October 2003)</li>
+                        <li>High-End Fiber Software Development Codes Support and Training (February 2005)</li>
+                        <li>Unix Shell Programming Seminar (August 2000)</li>
+                        <li>SCSI/Fiber Channel Interface Seminar (November 1998)</li>
+                        <li>Compatibility Evaluation of Hard Disk Drive | Fujitsu Kawasaki, Japan (July 1996–July 1998)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+        
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="contact-section">
+            <h2 class="section-title">Let's Connect</h2>
+            <p style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 2rem;">
+                Ready to discuss your next project or opportunity? I'm always excited to explore new challenges!
+            </p>
+            <div class="contact-grid">
+                <div class="contact-item" onclick="copyToClipboard('anonymous@gmail.com')">
+                    <div class="contact-icon">📧</div>
+                    <div class="contact-label">Email</div>
+                    <div class="contact-value">anonymous@gmail.com</div>
+                </div>
+                <div class="contact-item" onclick="copyToClipboard('+1 (403) 987-6543')">
+                    <div class="contact-icon">📱</div>
+                    <div class="contact-label">Phone</div>
+                    <div class="contact-value">+1 (403) 987-6543</div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-label">Location</div>
+                    <div class="contact-value">Calgary, Alberta, Canada</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Modal -->
+    <div class="modal" id="contactModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <h3 style="margin-bottom: 2rem; color: var(--primary);">🚀 Let's Build Something Amazing</h3>
+            <p style="color: var(--text-muted); margin-bottom: 2rem;">
+                Whether you're looking for a senior developer to lead your next project, 
+                or need expertise in full-stack development, I'm here to help bring your vision to life.
+            </p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary" onclick="copyToClipboard('anonymous@gmail.com')">
+                    📧 Copy Email
+                </button>
+                <button class="btn btn-secondary" onclick="copyToClipboard('+1 (403) 987-6543')">
+                    📱 Copy Phone
+                </button>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.155.0/build/three.min.js"></script>
+    <script src="cube.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
